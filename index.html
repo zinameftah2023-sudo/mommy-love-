@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Letters For My Sami 💌</title>
+    <style>
+        :root {
+            --bg-color: #fdf6f0;
+            --card-bg: #fff0f3;
+            --primary: #d81159;
+            --secondary: #8f2d56;
+            --text-color: #4a2d38;
+            --accent: #ff85a1;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 650px;
+            width: 100%;
+            text-align: center;
+        }
+
+        h1 {
+            color: var(--primary);
+            font-size: 2.2rem;
+            margin-bottom: 5px;
+        }
+
+        p.subtitle {
+            color: var(--secondary);
+            font-size: 1.1rem;
+            margin-bottom: 25px;
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+            gap: 12px;
+            margin-bottom: 25px;
+        }
+
+        .menu-btn {
+            background-color: var(--accent);
+            color: white;
+            border: none;
+            padding: 12px 15px;
+            border-radius: 12px;
+            font-size: 0.95rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.2s, background-color 0.2s;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        .menu-btn:hover {
+            background-color: var(--primary);
+            transform: translateY(-2px);
+        }
+
+        .letter-card {
+            background-color: var(--card-bg);
+            border: 2px dashed var(--accent);
+            border-radius: 20px;
+            padding: 25px;
+            text-align: left;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.08);
+            display: none;
+            animation: fadeIn 0.4s ease-in-out;
+        }
+
+        .letter-card.active {
+            display: block;
+        }
+
+        .letter-card h2 {
+            color: var(--primary);
+            margin-top: 0;
+            border-bottom: 2px solid var(--accent);
+            padding-bottom: 8px;
+        }
+
+        .letter-card p {
+            line-height: 1.6;
+            font-size: 1.05rem;
+            white-space: pre-line;
+        }
+
+        .signature {
+            text-align: right;
+            font-weight: bold;
+            color: var(--secondary);
+            margin-top: 20px;
+            font-size: 1.1rem;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Open When You Need Me 💌</h1>
+        <p class="subtitle">A little corner of the internet made just for my favorite boy, Sami.</p>
+
+        <!-- Navigation Buttons -->
+        <div class="menu-grid">
+            <button class="menu-btn" onclick="openLetter('birthday')">🎉 Birthday</button>
+            <button class="menu-btn" onclick="openLetter('anniversary')">🥂 Anniversary</button>
+            <button class="menu-btn" onclick="openLetter('missyou')">🥺 Miss You</button>
+            <button class="menu-btn" onclick="openLetter('recipes')">🧁 Real Recipes</button>
+            <button class="menu-btn" onclick="openLetter('jokes')">🖤 Dark Humor</button>
+            <button class="menu-btn" onclick="openLetter('pickup')">✨ Pickup Lines</button>
+        </div>
+
+        <!-- Letters Content -->
+        
+        <!-- 1. Birthday -->
+        <div id="birthday" class="letter-card active">
+            <h2>🎉 Happy Birthday, My Love!</h2>
+            <p>My dearest Sami, my handsome king, my whole world,
+
+            Happy Birthday! Another year older, finer, and even more deeply loved by me. Watching you grow, smile, and conquer life makes me the proudest girl alive. Thank you for being my safe space, my biggest laugh, and the absolute light of my days. 
+
+            I hope this year brings you everything your heart desires. Just know that no matter what, Mommy is always right here cheering for you, spoiling you, and loving you more than words can say. Have the best day ever, my love!</p>
+            <div class="signature">Forever yours,<br>Mommy ❤️</div>
+        </div>
+
+        <!-- 2. Anniversary -->
+        <div id="anniversary" class="letter-card">
+            <h2>🥂 Khalini Dikra / Our Anniversary</h2>
+            <p>My sweet Sami,
+
+            Like the song says, "Khalini dikra ghajmila"—let us remain a beautiful memory and an undeniable truth, no matter what. Even when distance or life tries to keep us apart, we are always the best couple, matching souls that belong to each other. 
+
+            Thank you for every single second we share. Even in the quietest moments, we remain unmatched. Here is to us, to our bond, and to being the greatest team in this world.</p>
+            <div class="signature">All my love,<br>Mommy 🥂</div>
+        </div>
+
+        <!-- 3. Miss You -->
+        <div id="missyou" class="letter-card">
+            <h2>🥺 Open When You Miss Me</h2>
+            <p>Hey my baby boy,
+
+            Are you missing me already? Because I'm probably missing you ten times more. Even when we're apart, you're constantly on my mind. 
+
+            Yk mommy is working hard to get money and build a career for us to live comfortably. Every step I take is for our future together. Until we can finally close the distance and be side by side every single day, remember that my heart is entirely yours.</p>
+            <div class="signature">Sending you the biggest hug,<br>Mommy 🫂</div>
+        </div>
+
+        <!-- 4. Real Recipes -->
+        <div id="recipes" class="letter-card">
+            <h2>🧁 Mommy's Kitchen: Real Gourmet Recipes</h2>
+            <p>For my favorite chef, Sami! Here are two proper, high-end recipes to treat yourself:
+
+            **🍋 Full Lemon Pound Cake:**
+            *   **Ingredients:** 1.5 cups flour, 1 tsp baking powder, a pinch of salt, 1 cup sugar, zest of 2 lemons, 3/4 cup plain yogurt (or sour cream), 3 eggs, 1/2 cup melted butter, 3 tbsp fresh lemon juice.
+            *   **Glaze:** 1 cup powdered sugar + 2 tbsp lemon juice.
+            *   **How to make:** Whisk sugar and lemon zest together until fragrant. Whisk in eggs, yogurt, melted butter, and lemon juice. Gently fold in dry ingredients. Pour into a greased loaf pan and bake at 175°C for about 45-50 minutes until golden. Drizzle glaze on top once cooled!
+
+            **🍪 Brown Butter Chocolate Chip Cookies:**
+            *   **Ingredients:** 1 cup unsalted butter, 1 cup brown sugar, 1/2 cup white sugar, 2 eggs, 2 tsp vanilla, 2.25 cups flour, 1 tsp baking soda, and a lot of chocolate chips.
+            *   **How to make:** Melt butter in a pan over medium heat, swirling until it turns amber-brown and smells nutty (that's the magic brown butter!). Let it cool slightly. Mix it with both sugars, eggs, and vanilla. Stir in flour and baking soda, fold in chocolate chips, chill the dough for 30 minutes, then bake at 180°C for 10-12 minutes for chewy perfection.</p>
+            <div class="signature">Bake with love,<br>Mommy 👩‍🍳</div>
+        </div>
+
+        <!-- 5. Dark Humor Jokes -->
+        <div id="jokes" class="letter-card">
+            <h2>🖤 Open When You Need a Laugh (Dark Humor)</h2>
+            <p>Instagram dark humor collection, just for you:
+
+            1. Why is the white guy the scariest in jail? Bc he is the one that actually did it. 💀
+            2. It takes 7 wipes to know it only took 6.
+            3. Where did the white person hide after murdering the black man? Behind a badge.
+            4. What do you call a group of trans women? The X-men.</p>
+            <div class="signature">Keep smiling, handsome,<br>Mommy 🖤</div>
+        </div>
+
+        <!-- 6. Pickup Lines -->
+        <div id="pickup" class="letter-card">
+            <h2>✨ Just For You (Pickup Lines)</h2>
+            <p>To keep you smiling all day long, handsome:
+
+            1. Are you a parking ticket? Because you've got *fine* written all over you. 😉
+            2. Do you have a map? Because I keep getting lost in your eyes... and honestly, I don't want to find my way out.
+            3. Are you made of copper and tellurium? Because you're Cu-Te! 🧬
+            4. If you were a vegetable, you'd be a *cute-cumber*. 
+            
+            Never forget how gorgeous you are to me!</p>
+            <div class="signature">Smiles only,<br>Mommy ✨</div>
+        </div>
+
+    </div>
+
+    <script>
+        function openLetter(letterId) {
+            // Hide all letters
+            const cards = document.querySelectorAll('.letter-card');
+            cards.forEach(card => card.classList.remove('active'));
+
+            // Show the selected letter
+            const target = document.getElementById(letterId);
+            if (target) {
+                target.classList.add('active');
+            }
+        }
+    </script>
+
+</body>
+</html>
